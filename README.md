@@ -1,4 +1,4 @@
-# Challenge 2025 Temperature Sensor System with Octave Integration
+# Embedded Linux Thermal Telemetry & Emulation Platform
 
 ## Índice / Table of Contents
 
